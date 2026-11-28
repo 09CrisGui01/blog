@@ -4,6 +4,9 @@ author:
   googleplus: "@heuristic-way"
   github: "@heuristic-way"
   codeberg: "@heuristic-way"
+
+owner: Heuristic Guy
+
 permalink: /blog/:slug
 lang: en
 title: The Heuristic Way
@@ -13,9 +16,18 @@ description: >-
   line in _config.yml. It will appear in your document head meta (for
   Google search results) and in your feed.xml site description.
 baseurl: ""
-url: "localhost"
+url: "blog-cqg.pages.dev"
 
-# Build settings
-#theme: minima
-#plugins:
-#- jekyll-feed
+defaults:
+  - scope:
+      path: ""
+      type: about
+    values:
+      permalink: about
+
+page_size: 4
+paginate_path: "/articles/page-:num"
+paginate_page: page-
+
+robots_txt: >-
+  User-agent: *

@@ -1,0 +1,8 @@
+{% capture words %}
+{{ content | number_of_words | minus: 180 }}
+{% endcapture %}
+{% unless words contains '-' %}
+{% assign result = words | plus: 150 | divided_by: 150 %}
+{% endunless %}
+
+{% if result < 2 %} {{result}} minute to read {% else %} {{result}} minutes to read {% endif %}
